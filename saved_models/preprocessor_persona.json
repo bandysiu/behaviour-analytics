@@ -1,0 +1,60 @@
+{
+  "sequence_length": 20,
+  "page_vocab": {
+    "token2idx": {
+      "<PAD>": 0,
+      "<UNK>": 1,
+      "reports.overview": 2,
+      "ledger.overview": 3,
+      "ledger.entries": 4,
+      "batch.upload": 5,
+      "dashboard": 6,
+      "reports.analytics": 7,
+      "invoices.new": 8,
+      "payments.overview": 9,
+      "reports.cashflow": 10,
+      "batch.overview": 11,
+      "settings.notifications": 12,
+      "transfers.overview": 13,
+      "onboarding.company": 14,
+      "support.overview": 15,
+      "accounts.details": 16,
+      "payments.new": 17,
+      "accounts.overview": 18,
+      "transfers.new": 19,
+      "invoices.overview": 20,
+      "settings.profile": 21,
+      "payments.history": 22,
+      "onboarding.accounts": 23,
+      "onboarding.welcome": 24
+    }
+  },
+  "event_type_vocab": {
+    "token2idx": {
+      "<PAD>": 0,
+      "<UNK>": 1,
+      "CLICK": 2,
+      "PAGE_VIEW": 3,
+      "ACTION": 4
+    }
+  },
+  "action_vocab": {
+    "token2idx": {
+      "<PAD>": 0,
+      "<UNK>": 1,
+      "button.upload": 2,
+      "export.csv": 3,
+      "button.approve": 4,
+      "export.pdf": 5,
+      "form.submit": 6,
+      "button.filter": 7,
+      "button.download": 8,
+      "button.pay": 9,
+      "menu.open": 10,
+      "button.transfer": 11,
+      "menu.close": 12,
+      "form.cancel": 13,
+      "button.reject": 14
+    }
+  }
+}
